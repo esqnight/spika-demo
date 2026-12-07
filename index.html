@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPIKA — лазерная эпиляция и коррекция фигуры в Ачинске</title>
+<meta name="description" content="Студия SPIKA в Ачинске: диодный лазер, EMS Sculpt, вакуумный массаж, кавитация. Рейтинг 5.0 в 2ГИС. Первый визит со скидкой 50%.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{pearl:'#F7F3EF',ink:'#241E1C',rose:'#C88A7B',velvet:'#2A211F'},fontFamily:{serif:['"Cormorant Garamond"','serif'],sans:['Manrope','sans-serif']}}}}
+</script>
+<style>
+body{background:#F7F3EF;color:#241E1C}
+details summary{list-style:none;cursor:pointer}details summary::-webkit-details-marker{display:none}
+details[open] .plus{transform:rotate(45deg)}
+.drawer{transform:translateX(100%);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.drawer.open{transform:none}
+.zone input:checked+div{background:rgba(200,138,123,.16);border-color:#C88A7B}
+.zone input:checked+div .tick{background:#C88A7B;border-color:#C88A7B}
+.zone input:checked+div .tick svg{opacity:1}
+.ph{background:linear-gradient(135deg,#e9ddd4,#d9bfb4)}
+</style>
+</head>
+<body class="font-sans antialiased overflow-x-hidden">
+
+<div class="fixed -z-10 top-0 -left-40 w-[500px] h-[500px] rounded-full bg-rose blur-[120px] opacity-25"></div>
+<div class="fixed -z-10 bottom-0 -right-40 w-[500px] h-[500px] rounded-full bg-rose blur-[120px] opacity-25"></div>
+
+<header class="sticky top-0 z-40 bg-pearl/80 backdrop-blur-md border-b border-rose/15">
+  <div class="max-w-7xl mx-auto px-5 h-[72px] flex items-center justify-between gap-6">
+    <a href="#top" class="font-serif text-3xl tracking-[0.18em] font-semibold">SPIKA</a>
+    <nav class="hidden lg:flex gap-7 text-sm font-medium">
+      <a href="#calc" class="hover:text-rose transition">Калькулятор</a>
+      <a href="#tech" class="hover:text-rose transition">Процедуры</a>
+      <a href="#faq" class="hover:text-rose transition">Подготовка</a>
+      <a href="#reviews" class="hover:text-rose transition">Отзывы</a>
+      <a href="#contacts" class="hover:text-rose transition">Контакты</a>
+    </nav>
+    <div class="hidden xl:block text-xs leading-5 text-ink/70">ул. Декабристов, 55<br><a href="tel:+79676125046" class="font-semibold text-ink hover:text-rose transition">+7 (967) 612-50-46</a></div>
+    <div class="flex items-center gap-3">
+      <button onclick="openDrawer()" class="relative p-2.5 rounded-full border border-rose/40 hover:bg-rose/10 transition" aria-label="Выбранные процедуры">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path d="M6 7h12l-1 12H7L6 7Zm3 0a3 3 0 0 1 6 0"/></svg>
+        <span id="badge" class="absolute -top-1 -right-1 min-w-[20px] h-5 px-1 rounded-full bg-rose text-white text-[11px] font-bold grid place-items-center">0</span>
+      </button>
+      <button onclick="openDrawer()" class="hidden sm:block bg-rose text-white text-sm font-semibold px-5 py-3 rounded-full hover:shadow-[0_10px_35px_rgba(200,138,123,0.45)] transition-all duration-300">Записаться со скидкой 50%</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="max-w-7xl mx-auto px-5 pt-12 pb-20 grid lg:grid-cols-2 gap-12 items-center">
+  <div>
+    <div class="inline-flex items-center gap-2 bg-white/60 backdrop-blur-md border border-rose/30 rounded-full px-4 py-2 text-xs font-semibold mb-7">
+      <span class="text-rose">★★★★★</span> Рейтинг 5.0 в 2ГИС <span class="text-rose">•</span> Первый визит со скидкой 50%
+    </div>
+    <h1 class="font-serif text-5xl md:text-7xl leading-[1.02] font-medium">Лазерная эпиляция и коррекция фигуры в&nbsp;Ачинске <em class="text-rose">с&nbsp;гарантией результата</em></h1>
+    <p class="mt-7 text-lg text-ink/70 max-w-xl leading-relaxed">Гладкая кожа и стройный силуэт без стеснения и лишних усилий. Современные аппараты, деликатный подход и комфортные сеансы без боли — в уютной студии на Декабристов.</p>
+    <div class="mt-9 flex flex-wrap gap-4">
+      <a href="#calc" class="bg-rose text-white font-semibold px-8 py-4 rounded-full hover:shadow-[0_10px_35px_rgba(200,138,123,0.45)] transition-all duration-300">Рассчитать стоимость</a>
+      <a href="#tech" class="border border-ink/25 font-semibold px-8 py-4 rounded-full hover:border-rose hover:shadow-[0_10px_35px_rgba(200,138,123,0.2)] transition-all duration-300">Выбрать процедуру</a>
+    </div>
+    <div class="mt-12 grid grid-cols-3 gap-4 max-w-lg">
+      <div><div class="font-serif text-4xl">5.0</div><div class="text-xs text-ink/60">оценка клиенток в 2ГИС</div></div>
+      <div><div class="font-serif text-4xl">2,2К</div><div class="text-xs text-ink/60">подписчиков во ВКонтакте</div></div>
+      <div><div class="font-serif text-4xl">08–21</div><div class="text-xs text-ink/60">ежедневно, по записи</div></div>
+    </div>
+  </div>
+  <div class="relative">
+    <div class="absolute -top-10 -right-10 w-72 h-72 rounded-full bg-rose blur-[120px] opacity-25"></div>
+    <div class="relative rounded-[2.5rem] p-8 sm:p-10 border border-white/70 backdrop-blur-md shadow-[0_30px_80px_rgba(200,138,123,0.3)] overflow-hidden" style="background:linear-gradient(145deg,rgba(255,255,255,.85),rgba(232,196,170,.55) 55%,rgba(200,138,123,.5))">
+      <div class="absolute -right-16 -top-16 w-56 h-56 rounded-full" style="background:radial-gradient(circle,rgba(255,226,170,.7),transparent 70%)"></div>
+      <div class="relative">
+        <span class="inline-block text-xs font-bold tracking-widest uppercase bg-velvet text-pearl rounded-full px-4 py-2">Акция для новых клиенток</span>
+        <div class="mt-6 font-serif text-[8rem] sm:text-[10rem] leading-[0.85] text-velvet">−50%</div>
+        <div class="font-serif text-3xl sm:text-4xl mt-3">Первый визит на любую зону</div>
+        <ul class="mt-6 space-y-2.5 text-sm font-medium">
+          <li class="flex gap-3"><span class="text-rose">✦</span>Лазерная эпиляция и аппаратная коррекция</li>
+          <li class="flex gap-3"><span class="text-rose">✦</span>Бесплатная консультация перед процедурой</li>
+          <li class="flex gap-3"><span class="text-rose">✦</span>Ежедневно с 08:00 до 21:00 по записи</li>
+        </ul>
+        <div class="mt-7 bg-white/70 backdrop-blur-md rounded-2xl p-5 border border-white">
+          <div class="flex items-center justify-between"><span class="text-rose tracking-widest">★★★★★</span><span class="text-xs font-semibold text-ink/60">5.0 · 2ГИС</span></div>
+          <p class="mt-2 text-sm leading-relaxed text-ink/80">«Всё прошло спокойно и деликатно, кабинет уютный. Записалась на курс».</p>
+          <p class="mt-2 text-xs font-semibold">Наталья, Ачинск</p>
+        </div>
+        <button onclick="openDrawer()" class="mt-7 w-full bg-velvet text-pearl font-semibold py-4 rounded-full hover:shadow-[0_10px_35px_rgba(42,33,31,0.35)] transition-all duration-300">Записаться со скидкой 50%</button>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<section id="calc" class="bg-velvet text-pearl py-24 relative overflow-hidden">
+  <div class="absolute top-0 right-0 w-96 h-96 rounded-full bg-rose blur-[120px] opacity-25"></div>
+  <div class="max-w-6xl mx-auto px-5 relative">
+    <div class="text-center max-w-2xl mx-auto">
+      <p class="text-rose text-sm font-semibold tracking-widest uppercase">Калькулятор</p>
+      <h2 class="font-serif text-4xl md:text-6xl mt-3">Соберите свой комплекс — и&nbsp;платите меньше</h2>
+      <p class="mt-5 text-pearl/70">Две зоны — скидка 15%. Три и более — «Выгодный комплекс» со скидкой 25%.</p>
+    </div>
+    <div class="mt-12 grid lg:grid-cols-5 gap-8">
+      <div class="lg:col-span-3 bg-white/5 backdrop-blur-md border border-white/10 rounded-3xl p-6 md:p-8">
+        <div class="inline-flex bg-white/10 rounded-full p-1 mb-7" id="tabs">
+          <button data-tab="laser" class="px-6 py-3 rounded-full text-sm font-semibold transition">Лазерная эпиляция</button>
+          <button data-tab="body" class="px-6 py-3 rounded-full text-sm font-semibold transition">Коррекция фигуры</button>
+        </div>
+        <div id="zones" class="grid sm:grid-cols-2 gap-3"></div>
+      </div>
+      <div class="lg:col-span-2">
+        <div class="lg:sticky lg:top-28 bg-white/8 bg-white/10 backdrop-blur-md border border-rose/30 rounded-3xl p-7 hover:shadow-[0_10px_35px_rgba(200,138,123,0.2)] transition-all duration-300">
+          <div class="text-sm text-pearl/60">Ваш комплекс</div>
+          <div id="chosen" class="mt-2 text-sm min-h-[48px] text-pearl/90">Отметьте зоны слева</div>
+          <div id="promo" class="mt-4 inline-block text-xs font-bold px-3 py-1.5 rounded-full bg-white/10 text-pearl/70">Выберите 2 зоны — скидка 15%</div>
+          <div class="mt-6 space-y-3 text-sm">
+            <div class="flex justify-between"><span class="text-pearl/60">Без скидки</span><span id="old" class="line-through text-pearl/50">0 ₽</span></div>
+            <div class="flex justify-between"><span class="text-pearl/60">Ваша выгода</span><span id="save" class="text-rose font-bold">0 ₽</span></div>
+          </div>
+          <div class="mt-5 pt-5 border-t border-white/15 flex justify-between items-end">
+            <span class="text-pearl/70">К оплате</span>
+            <span id="total" class="font-serif text-5xl">0 ₽</span>
+          </div>
+          <button id="lock" onclick="openDrawer()" disabled class="mt-7 w-full bg-rose text-white font-semibold py-4 rounded-full transition-all duration-300 hover:shadow-[0_10px_35px_rgba(200,138,123,0.45)] disabled:opacity-40 disabled:cursor-not-allowed">Зафиксировать цену и записаться</button>
+          <p class="mt-4 text-xs text-pearl/50 text-center">Цена за один сеанс. На первый визит дополнительно действует скидка 50%.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="tech" class="max-w-7xl mx-auto px-5 py-24">
+  <div class="max-w-2xl">
+    <p class="text-rose text-sm font-semibold tracking-widest uppercase">Аппараты и процедуры</p>
+    <h2 class="font-serif text-4xl md:text-6xl mt-3">Технологии, которые работают за вас</h2>
+  </div>
+  <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+    <article class="group bg-white/60 backdrop-blur-md rounded-3xl overflow-hidden border border-rose/15 hover:shadow-[0_10px_35px_rgba(200,138,123,0.2)] hover:-translate-y-1 transition-all duration-300">
+      <div class="p-6 pb-0 flex items-start justify-between"><div class="w-16 h-16 rounded-full bg-rose/15 border border-rose/30 grid place-items-center text-rose"><svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M18.4 5.6l-2.8 2.8M8.4 15.6l-2.8 2.8"/><circle cx="12" cy="12" r="2.5"/></svg></div><span class="font-serif text-6xl leading-none text-rose/40">01</span></div>
+      <div class="p-6"><h3 class="font-serif text-2xl">Диодный лазер нового поколения</h3><p class="mt-2 text-sm text-ink/65 leading-relaxed">Гладкая кожа надолго: мягкое охлаждение, быстрые сеансы и комфорт без боли.</p><button onclick="pick('laser')" class="mt-4 text-sm font-semibold text-rose">Выбрать зоны →</button></div>
+    </article>
+    <article class="group bg-white/60 backdrop-blur-md rounded-3xl overflow-hidden border border-rose/15 hover:shadow-[0_10px_35px_rgba(200,138,123,0.2)] hover:-translate-y-1 transition-all duration-300">
+      <div class="p-6 pb-0 flex items-start justify-between"><div class="w-16 h-16 rounded-full bg-rose/15 border border-rose/30 grid place-items-center text-rose"><svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg></div><span class="font-serif text-6xl leading-none text-rose/40">02</span></div>
+      <div class="p-6"><h3 class="font-serif text-2xl">EMS Sculpt — рельеф мышц без спортзала</h3><p class="mt-2 text-sm text-ink/65 leading-relaxed">Электромагнитная стимуляция: подтянутый живот и ягодицы, минус лишние сантиметры.</p><button onclick="pick('body')" class="mt-4 text-sm font-semibold text-rose">Выбрать процедуру →</button></div>
+    </article>
+    <article class="group bg-white/60 backdrop-blur-md rounded-3xl overflow-hidden border border-rose/15 hover:shadow-[0_10px_35px_rgba(200,138,123,0.2)] hover:-translate-y-1 transition-all duration-300">
+      <div class="p-6 pb-0 flex items-start justify-between"><div class="w-16 h-16 rounded-full bg-rose/15 border border-rose/30 grid place-items-center text-rose"><svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M3 8c3-3 6 3 9 0s6 3 9 0M3 14c3-3 6 3 9 0s6 3 9 0M3 20c3-3 6 3 9 0s6 3 9 0"/></svg></div><span class="font-serif text-6xl leading-none text-rose/40">03</span></div>
+      <div class="p-6"><h3 class="font-serif text-2xl">Вакуумный массаж против объёмов и целлюлита</h3><p class="mt-2 text-sm text-ink/65 leading-relaxed">Разгоняет лимфу, выравнивает рельеф кожи и уменьшает объёмы проблемных зон.</p><button onclick="pick('body')" class="mt-4 text-sm font-semibold text-rose">Выбрать процедуру →</button></div>
+    </article>
+    <article class="group bg-white/60 backdrop-blur-md rounded-3xl overflow-hidden border border-rose/15 hover:shadow-[0_10px_35px_rgba(200,138,123,0.2)] hover:-translate-y-1 transition-all duration-300">
+      <div class="p-6 pb-0 flex items-start justify-between"><div class="w-16 h-16 rounded-full bg-rose/15 border border-rose/30 grid place-items-center text-rose"><svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 12h3l2-5 3 10 2-7 2 2h4"/><circle cx="12" cy="12" r="10"/></svg></div><span class="font-serif text-6xl leading-none text-rose/40">04</span></div>
+      <div class="p-6"><h3 class="font-serif text-2xl">Ультразвуковая кавитация</h3><p class="mt-2 text-sm text-ink/65 leading-relaxed">Бережно разрушает жировые отложения без разрезов и реабилитации.</p><button onclick="pick('body')" class="mt-4 text-sm font-semibold text-rose">Выбрать процедуру →</button></div>
+    </article>
+  </div>
+</section>
+
+<section class="max-w-7xl mx-auto px-5 pb-24">
+  <div class="grid md:grid-cols-3 gap-6">
+    <div class="rounded-3xl bg-white/60 backdrop-blur-md border border-rose/20 p-8 flex flex-col justify-center hover:shadow-[0_10px_35px_rgba(200,138,123,0.2)] transition-all duration-300"><div class="font-serif text-6xl text-rose">100%</div><p class="mt-3 text-sm text-ink/70 leading-relaxed">стерильность и одноразовые расходники для каждой клиентки</p></div>
+    <div class="rounded-3xl bg-white/60 backdrop-blur-md border border-rose/20 p-8 flex flex-col justify-center hover:shadow-[0_10px_35px_rgba(200,138,123,0.2)] transition-all duration-300"><div class="font-serif text-6xl text-rose">0 ₽</div><p class="mt-3 text-sm text-ink/70 leading-relaxed">бесплатная консультация перед процедурой — подберём зоны и курс</p></div>
+    <div class="rounded-3xl bg-white/60 backdrop-blur-md border border-rose/20 p-8 flex flex-col justify-center">
+      <p class="font-serif text-3xl leading-snug">«Помочь вам раскрыть естественную красоту, избавиться от стеснения и почувствовать уверенность в каждом движении»</p>
+      <p class="mt-4 text-sm text-rose font-semibold">Миссия студии SPIKA</p>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="bg-white/40 py-24">
+  <div class="max-w-6xl mx-auto px-5 grid lg:grid-cols-2 gap-14">
+    <div>
+      <p class="text-rose text-sm font-semibold tracking-widest uppercase">Первый сеанс</p>
+      <h2 class="font-serif text-4xl md:text-5xl mt-3">Как подготовиться и о чём все спрашивают</h2>
+      <div class="mt-8 grid sm:grid-cols-2 gap-4"><div class="rounded-3xl bg-velvet text-pearl p-7"><div class="font-serif text-5xl text-rose">5.0</div><p class="mt-2 text-sm text-pearl/70">средняя оценка клиенток в 2ГИС</p></div><div class="rounded-3xl bg-white/70 backdrop-blur-md border border-rose/20 p-7"><div class="font-serif text-5xl text-rose">08–21</div><p class="mt-2 text-sm text-ink/70">ежедневно, удобное время после работы</p></div></div>
+    </div>
+    <div class="space-y-3" id="faqList">
+      <details class="bg-white/70 backdrop-blur-md rounded-2xl border border-rose/15 p-5 hover:shadow-[0_10px_35px_rgba(200,138,123,0.2)] transition-all duration-300"><summary class="flex justify-between gap-4 font-semibold">Как подготовиться к сеансу?<span class="plus text-rose text-2xl leading-none transition">+</span></summary><p class="mt-3 text-sm text-ink/70 leading-relaxed">За 1–2 дня до визита сбрейте волосы в зоне процедуры, не загорайте и не используйте автозагар, в день сеанса не наносите кремы и дезодорант. Мы подскажем всё при записи.</p></details>
+      <details class="bg-white/70 backdrop-blur-md rounded-2xl border border-rose/15 p-5 hover:shadow-[0_10px_35px_rgba(200,138,123,0.2)] transition-all duration-300"><summary class="flex justify-between gap-4 font-semibold">Больно ли это?<span class="plus text-rose text-2xl leading-none transition">+</span></summary><p class="mt-3 text-sm text-ink/70 leading-relaxed">Диодный лазер оснащён системой охлаждения, поэтому ощущения — лёгкое тепло и редкие покалывания. Большинство клиенток отмечают, что терпеть ничего не пришлось.</p></details>
+      <details class="bg-white/70 backdrop-blur-md rounded-2xl border border-rose/15 p-5 hover:shadow-[0_10px_35px_rgba(200,138,123,0.2)] transition-all duration-300"><summary class="flex justify-between gap-4 font-semibold">Сколько сеансов нужно?<span class="plus text-rose text-2xl leading-none transition">+</span></summary><p class="mt-3 text-sm text-ink/70 leading-relaxed">Для устойчивого результата в среднем нужен курс из нескольких сеансов с интервалом 4–6 недель — точное число зависит от зоны и типа волос. Для коррекции фигуры подбираем курс индивидуально.</p></details>
+      <details class="bg-white/70 backdrop-blur-md rounded-2xl border border-rose/15 p-5 hover:shadow-[0_10px_35px_rgba(200,138,123,0.2)] transition-all duration-300"><summary class="flex justify-between gap-4 font-semibold">Есть ли противопоказания?<span class="plus text-rose text-2xl leading-none transition">+</span></summary><p class="mt-3 text-sm text-ink/70 leading-relaxed">Беременность и лактация, онкологические и острые кожные заболевания, свежий загар, некоторые хронические состояния. Перед процедурой мастер уточнит самочувствие и при необходимости посоветует консультацию врача.</p></details>
+      <details class="bg-white/70 backdrop-blur-md rounded-2xl border border-rose/15 p-5 hover:shadow-[0_10px_35px_rgba(200,138,123,0.2)] transition-all duration-300"><summary class="flex justify-between gap-4 font-semibold">Что взять с собой?<span class="plus text-rose text-2xl leading-none transition">+</span></summary><p class="mt-3 text-sm text-ink/70 leading-relaxed">Ничего особенного — всё необходимое есть в кабинете. Приходите в удобной одежде и приходите за 5 минут до записи.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" class="max-w-7xl mx-auto px-5 py-24">
+  <div class="flex flex-wrap items-end justify-between gap-6">
+    <div><p class="text-rose text-sm font-semibold tracking-widest uppercase">Отзывы</p><h2 class="font-serif text-4xl md:text-6xl mt-3">Нам доверяют клиентки Ачинска</h2></div>
+    <a href="https://vk.com/spika_achinsk" target="_blank" rel="noopener" class="text-sm font-semibold text-rose">Больше отзывов во ВКонтакте →</a>
+  </div>
+  <div class="mt-12 grid md:grid-cols-3 gap-6">
+    <figure class="bg-white/60 backdrop-blur-md rounded-3xl p-8 border border-rose/15 hover:shadow-[0_10px_35px_rgba(200,138,123,0.2)] transition-all duration-300"><div class="text-rose">★★★★★</div><blockquote class="mt-4 leading-relaxed">Давно хотела сделать глубокое бикини и боялась боли. Здесь всё прошло спокойно и деликатно, кабинет уютный, мастер всё объяснила. Записалась на курс.</blockquote><figcaption class="mt-5 text-sm font-semibold">Наталья, Ачинск</figcaption></figure>
+    <figure class="bg-white/60 backdrop-blur-md rounded-3xl p-8 border border-rose/15 hover:shadow-[0_10px_35px_rgba(200,138,123,0.2)] transition-all duration-300"><div class="text-rose">★★★★★</div><blockquote class="mt-4 leading-relaxed">Ходила на EMS Sculpt и вакуумный массаж. Уже после нескольких сеансов объёмы стали заметно меньше, а кожа подтянулась. Цены приятные.</blockquote><figcaption class="mt-5 text-sm font-semibold">Кристина, Ачинск</figcaption></figure>
+    <figure class="bg-white/60 backdrop-blur-md rounded-3xl p-8 border border-rose/15 hover:shadow-[0_10px_35px_rgba(200,138,123,0.2)] transition-all duration-300"><div class="text-rose">★★★★★</div><blockquote class="mt-4 leading-relaxed">Удобно, что работают до девяти вечера: успеваю после работы. Лазером делала ноги и подмышки — никакого раздражения, кожа гладкая.</blockquote><figcaption class="mt-5 text-sm font-semibold">Светлана, Ачинск</figcaption></figure>
+  </div>
+</section>
+
+<section class="max-w-6xl mx-auto px-5 pb-24">
+  <div class="bg-velvet text-pearl rounded-[2.5rem] p-10 md:p-16 text-center relative overflow-hidden">
+    <div class="absolute -top-20 left-1/2 -translate-x-1/2 w-96 h-96 rounded-full bg-rose blur-[120px] opacity-25"></div>
+    <h2 class="relative font-serif text-4xl md:text-6xl">Первый визит — со скидкой 50%</h2>
+    <p class="relative mt-5 text-pearl/70 max-w-xl mx-auto">Выберите зоны, зафиксируйте цену и оставьте телефон. Мы подтвердим запись в удобном для вас мессенджере.</p>
+    <button onclick="openDrawer()" class="relative mt-8 bg-rose text-white font-semibold px-10 py-4 rounded-full hover:shadow-[0_10px_35px_rgba(200,138,123,0.45)] transition-all duration-300">Записаться со скидкой 50%</button>
+  </div>
+</section>
+</main>
+
+<footer id="contacts" class="border-t border-rose/20 py-16">
+  <div class="max-w-7xl mx-auto px-5 grid md:grid-cols-4 gap-10 text-sm">
+    <div><div class="font-serif text-3xl tracking-[0.18em]">SPIKA</div><p class="mt-3 text-ink/60 leading-relaxed">Студия лазерной эпиляции и аппаратной коррекции фигуры</p></div>
+    <div><div class="font-semibold mb-3">Адрес</div><p class="text-ink/70 leading-relaxed">Ачинск, ул. Декабристов, 55, каб. 7 (1 этаж)</p></div>
+    <div><div class="font-semibold mb-3">График работы</div><p class="text-ink/70 leading-relaxed">Ежедневно 08:00–21:00<br>по предварительной записи</p></div>
+    <div><div class="font-semibold mb-3">Связаться</div><a href="tel:+79676125046" class="block text-ink/70 hover:text-rose transition">+7 (967) 612-50-46</a><a href="https://vk.com/spika_achinsk" target="_blank" rel="noopener" class="block mt-1 text-ink/70 hover:text-rose transition">vk.com/spika_achinsk</a></div>
+  </div>
+  <div class="max-w-7xl mx-auto px-5 mt-12 pt-6 border-t border-ink/10 text-xs text-ink/50 flex flex-wrap justify-between gap-3">
+    <span>© 2026 SPIKA. ИП / ООО, ОГРН / ИНН — указать реквизиты</span>
+    <span>Сайт не является публичной офертой. Имеются противопоказания, необходима консультация специалиста.</span>
+  </div>
+</footer>
+
+<button onclick="openDrawer()" class="sm:hidden fixed bottom-4 left-4 right-4 z-30 bg-rose text-white font-semibold py-4 rounded-full shadow-[0_10px_35px_rgba(200,138,123,0.5)]">Записаться со скидкой 50%</button>
+
+<div id="overlay" onclick="closeDrawer()" class="fixed inset-0 z-50 bg-velvet/60 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300"></div>
+<aside id="drawer" class="drawer fixed top-0 right-0 bottom-0 z-[60] w-full max-w-md bg-pearl shadow-2xl overflow-y-auto" aria-hidden="true">
+  <div class="p-7">
+    <div class="flex justify-between items-center"><h3 class="font-serif text-3xl">Запись в SPIKA</h3><button onclick="closeDrawer()" class="text-3xl leading-none px-2" aria-label="Закрыть">×</button></div>
+    <div class="mt-6 bg-velvet text-pearl rounded-2xl p-5">
+      <div class="text-xs text-pearl/60">Ваш комплекс</div>
+      <div id="dChosen" class="mt-1 text-sm">Зоны пока не выбраны — мастер подберёт на консультации</div>
+      <div class="mt-3 flex justify-between items-end"><span id="dOld" class="text-sm line-through text-pearl/50"></span><span id="dTotal" class="font-serif text-3xl"></span></div>
+      <div id="dSave" class="text-xs text-rose font-semibold mt-1"></div>
+    </div>
+    <form id="form" class="mt-6 space-y-4" novalidate>
+      <input id="fName" required placeholder="Ваше имя" class="w-full bg-white rounded-xl border border-ink/15 px-4 py-3.5 focus:outline-none focus:border-rose">
+      <input id="fPhone" required type="tel" placeholder="+7 (___) ___-__-__" class="w-full bg-white rounded-xl border border-ink/15 px-4 py-3.5 focus:outline-none focus:border-rose">
+      <select id="fTime" class="w-full bg-white rounded-xl border border-ink/15 px-4 py-3.5 focus:outline-none focus:border-rose">
+        <option>Утро (08:00–12:00)</option><option>День (12:00–17:00)</option><option>Вечер (17:00–21:00)</option>
+      </select>
+      <div>
+        <div class="text-sm font-semibold mb-2">Где подтвердить запись</div>
+        <div class="grid grid-cols-4 gap-2 text-xs font-semibold" id="msgs">
+          <label><input type="radio" name="m" value="MAX" class="peer sr-only" checked><div class="text-center py-3 rounded-xl border border-ink/15 bg-white peer-checked:bg-rose peer-checked:text-white peer-checked:border-rose cursor-pointer transition">MAX</div></label>
+          <label><input type="radio" name="m" value="Telegram" class="peer sr-only"><div class="text-center py-3 rounded-xl border border-ink/15 bg-white peer-checked:bg-rose peer-checked:text-white peer-checked:border-rose cursor-pointer transition">Telegram</div></label>
+          <label><input type="radio" name="m" value="WhatsApp" class="peer sr-only"><div class="text-center py-3 rounded-xl border border-ink/15 bg-white peer-checked:bg-rose peer-checked:text-white peer-checked:border-rose cursor-pointer transition">WhatsApp</div></label>
+          <label><input type="radio" name="m" value="Звонок" class="peer sr-only"><div class="text-center py-3 rounded-xl border border-ink/15 bg-white peer-checked:bg-rose peer-checked:text-white peer-checked:border-rose cursor-pointer transition">Звонок</div></label>
+        </div>
+      </div>
+      <label class="flex gap-3 items-start text-xs text-ink/70 leading-relaxed"><input id="fConsent" type="checkbox" class="mt-0.5 accent-[#C88A7B] w-4 h-4 shrink-0">Я согласен(на) на обработку персональных данных в соответствии с 152-ФЗ</label>
+      <details class="text-xs text-ink/60"><summary class="text-rose font-semibold">Читать политику обработки данных</summary>
+        <p class="mt-2 leading-relaxed">Оставляя заявку, вы даёте SPIKA согласие на обработку имени и номера телефона (сбор, запись, хранение, использование) исключительно для связи по записи на процедуры и подтверждения визита. Данные не передаются третьим лицам и хранятся до достижения цели обработки. Согласие можно отозвать, позвонив по телефону +7 (967) 612-50-46.</p>
+      </details>
+      <p id="err" class="hidden text-xs text-red-700"></p>
+      <button class="w-full bg-rose text-white font-semibold py-4 rounded-full hover:shadow-[0_10px_35px_rgba(200,138,123,0.45)] transition-all duration-300">Подтвердить запись</button>
+    </form>
+    <div id="done" class="hidden mt-10 text-center">
+      <div class="mx-auto w-16 h-16 rounded-full bg-rose/15 grid place-items-center text-rose text-3xl">✓</div>
+      <h4 class="font-serif text-3xl mt-5">Заявка принята</h4>
+      <p id="doneText" class="mt-3 text-sm text-ink/70 leading-relaxed"></p>
+      <button onclick="closeDrawer()" class="mt-6 border border-rose text-rose font-semibold px-8 py-3 rounded-full">Закрыть</button>
+    </div>
+  </div>
+</aside>
+
+<script>
+const DATA={
+  laser:[["Глубокое бикини",1600],["Подмышки",700],["Голени",1500],["Ноги полностью",2600],["Руки",1200],["Лицо",800]],
+  body:[["EMS Sculpt",1500],["Вакуумный массаж",1200],["УЗ-кавитация",1300]]
+};
+const sel=new Set();let tab='laser';
+const fmt=n=>n.toLocaleString('ru-RU').replace(/\u00a0/g,' ')+' ₽';
+const all=Object.values(DATA).flat();
+const $=id=>document.getElementById(id);
+
+function renderTabs(){
+  document.querySelectorAll('#tabs button').forEach(b=>{
+    const on=b.dataset.tab===tab;
+    b.className='px-6 py-3 rounded-full text-sm font-semibold transition '+(on?'bg-rose text-white':'text-pearl/70 hover:text-white');
+  });
+}
+function renderZones(){
+  $('zones').innerHTML=DATA[tab].map(([n,p])=>`
+    <label class="zone cursor-pointer"><input type="checkbox" class="sr-only" value="${n}" ${sel.has(n)?'checked':''}>
+      <div class="flex items-center gap-3 p-4 rounded-2xl border border-white/15 hover:border-rose/60 transition-all duration-300">
+        <span class="tick w-5 h-5 rounded-md border border-white/40 grid place-items-center shrink-0"><svg class="w-3 h-3 opacity-0 text-white" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></span>
+        <span class="flex-1 text-sm font-medium">${n}</span><span class="text-sm text-rose font-semibold whitespace-nowrap">${fmt(p)}</span>
+      </div></label>`).join('');
+  $('zones').querySelectorAll('input').forEach(i=>i.onchange=()=>{i.checked?sel.add(i.value):sel.delete(i.value);calc()});
+}
+function state(){
+  const items=all.filter(([n])=>sel.has(n));
+  const old=items.reduce((s,[,p])=>s+p,0);
+  const k=items.length,pct=k>=3?25:k===2?15:0;
+  const save=Math.round(old*pct/100);
+  return{items,old,pct,save,total:old-save,k};
+}
+function calc(){
+  const s=state();
+  $('badge').textContent=s.k;
+  $('chosen').textContent=s.k?s.items.map(i=>i[0]).join(' · '):'Отметьте зоны слева';
+  $('old').textContent=fmt(s.old);
+  $('save').textContent=fmt(s.save);
+  $('total').textContent=fmt(s.total);
+  $('lock').disabled=!s.k;
+  const p=$('promo');
+  if(s.pct===25){p.textContent='Выгодный комплекс — скидка 25%';p.className='mt-4 inline-block text-xs font-bold px-3 py-1.5 rounded-full bg-rose text-white'}
+  else if(s.pct===15){p.textContent='Скидка 15% · ещё одна зона — и скидка 25%';p.className='mt-4 inline-block text-xs font-bold px-3 py-1.5 rounded-full bg-rose/80 text-white'}
+  else{p.textContent=s.k?'Добавьте ещё зону — скидка 15%':'Выберите 2 зоны — скидка 15%';p.className='mt-4 inline-block text-xs font-bold px-3 py-1.5 rounded-full bg-white/10 text-pearl/70'}
+}
+document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{tab=b.dataset.tab;renderTabs();renderZones()});
+function pick(t){tab=t;renderTabs();renderZones();$('calc').scrollIntoView({behavior:'smooth'})}
+
+function openDrawer(){
+  const s=state();
+  $('dChosen').textContent=s.k?s.items.map(i=>i[0]).join(' · '):'Зоны пока не выбраны — мастер подберёт на консультации';
+  $('dOld').textContent=s.pct?fmt(s.old):'';
+  $('dTotal').textContent=s.k?fmt(s.total):'';
+  $('dSave').textContent=s.pct?`Скидка ${s.pct}% · экономия ${fmt(s.save)} + −50% на первый визит`:(s.k?'+ скидка 50% на первый визит':'Скидка 50% на первый визит');
+  $('form').classList.remove('hidden');$('done').classList.add('hidden');$('err').classList.add('hidden');
+  $('overlay').classList.remove('opacity-0','pointer-events-none');
+  $('drawer').classList.add('open');$('drawer').setAttribute('aria-hidden','false');
+  document.body.style.overflow='hidden';
+}
+function closeDrawer(){
+  $('overlay').classList.add('opacity-0','pointer-events-none');
+  $('drawer').classList.remove('open');$('drawer').setAttribute('aria-hidden','true');
+  document.body.style.overflow='';
+}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDrawer()});
+
+$('fPhone').addEventListener('input',e=>{
+  let d=e.target.value.replace(/\D/g,'');
+  if(d[0]==='8'||d[0]==='7')d=d.slice(1);
+  d=d.slice(0,10);
+  let r='+7';
+  if(d.length)r+=' ('+d.slice(0,3);
+  if(d.length>=3)r+=') '+d.slice(3,6);
+  if(d.length>=6)r+='-'+d.slice(6,8);
+  if(d.length>=8)r+='-'+d.slice(8,10);
+  e.target.value=r;
+});
+$('form').addEventListener('submit',e=>{
+  e.preventDefault();
+  const err=$('err');let m='';
+  if(!$('fName').value.trim())m='Укажите ваше имя';
+  else if($('fPhone').value.replace(/\D/g,'').length<11)m='Введите телефон полностью';
+  else if(!$('fConsent').checked)m='Нужно согласие на обработку персональных данных';
+  if(m){err.textContent=m;err.classList.remove('hidden');return}
+  const via=document.querySelector('input[name=m]:checked').value;
+  const s=state();
+  const payload={name:$('fName').value.trim(),phone:$('fPhone').value,time:$('fTime').value,messenger:via,zones:s.items.map(i=>i[0]),total:s.total};
+  window.dispatchEvent(new CustomEvent('spika:booking',{detail:payload}));
+  $('doneText').textContent=`${payload.name}, мы свяжемся с вами ${via==='Звонок'?'по телефону':'в '+via} в выбранное время (${payload.time.toLowerCase()}) и подтвердим запись.`;
+  $('form').classList.add('hidden');$('done').classList.remove('hidden');
+});
+
+renderTabs();renderZones();calc();
+</script>
+</body>
+</html>
